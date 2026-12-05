@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generator": "GitHup",
- "updated": 1796435700,
+ "updated": 1796436001,
  "name": "Ream.st Status",
  "status": "up",
  "monitors": [
@@ -11,8 +11,8 @@
    "url": "https://ream.st/",
    "status": "up",
    "code": 200,
-   "ms": 487,
-   "checked_at": 1796435699,
+   "ms": 1438,
+   "checked_at": 1796435999,
    "last_change": {
     "at": 1795652096,
     "from": "down",
@@ -21,22 +21,22 @@
    "uptime": {
     "24h": 100.0,
     "7d": 100.0,
-    "30d": 99.583,
+    "30d": 99.584,
     "90d": 99.346,
     "all": 99.346
    },
    "avg_ms": {
-    "24h": 681,
-    "7d": 840,
-    "30d": 814,
-    "90d": 1257,
-    "all": 1257
+    "24h": 713,
+    "7d": 845,
+    "30d": 815,
+    "90d": 1258,
+    "all": 1258
    },
    "totals": {
-    "checks": 1988,
-    "available": 1975,
-    "ms_sum": 2483532,
-    "ms_n": 1975,
+    "checks": 1989,
+    "available": 1976,
+    "ms_sum": 2484970,
+    "ms_n": 1976,
     "first": 1790866562
    },
    "incident": null
@@ -47,8 +47,8 @@
    "url": "https://multi.st/",
    "status": "up",
    "code": 200,
-   "ms": 485,
-   "checked_at": 1796435699,
+   "ms": 694,
+   "checked_at": 1796435999,
    "last_change": {
     "at": 1795652396,
     "from": "down",
@@ -62,17 +62,17 @@
     "all": 99.346
    },
    "avg_ms": {
-    "24h": 732,
-    "7d": 971,
+    "24h": 730,
+    "7d": 969,
     "30d": 918,
     "90d": 1253,
     "all": 1253
    },
    "totals": {
-    "checks": 1988,
-    "available": 1975,
-    "ms_sum": 2475651,
-    "ms_n": 1975,
+    "checks": 1989,
+    "available": 1976,
+    "ms_sum": 2476345,
+    "ms_n": 1976,
     "first": 1790866562
    },
    "incident": null
@@ -83,8 +83,8 @@
    "url": "https://twitch.multi.st/",
    "status": "up",
    "code": 200,
-   "ms": 1134,
-   "checked_at": 1796435699,
+   "ms": 2461,
+   "checked_at": 1796435999,
    "last_change": {
     "at": 1795652096,
     "from": "down",
@@ -93,22 +93,22 @@
    "uptime": {
     "24h": 100.0,
     "7d": 100.0,
-    "30d": 99.583,
-    "90d": 99.647,
-    "all": 99.647
+    "30d": 99.584,
+    "90d": 99.648,
+    "all": 99.648
    },
    "avg_ms": {
-    "24h": 923,
-    "7d": 992,
-    "30d": 1047,
-    "90d": 1419,
-    "all": 1419
+    "24h": 987,
+    "7d": 1004,
+    "30d": 1049,
+    "90d": 1420,
+    "all": 1420
    },
    "totals": {
-    "checks": 1988,
-    "available": 1981,
-    "ms_sum": 2812023,
-    "ms_n": 1981,
+    "checks": 1989,
+    "available": 1982,
+    "ms_sum": 2814484,
+    "ms_n": 1982,
     "first": 1790866562
    },
    "incident": null
@@ -119,8 +119,8 @@
    "url": "https://youtube.multi.st/",
    "status": "up",
    "code": 200,
-   "ms": 621,
-   "checked_at": 1796435699,
+   "ms": 822,
+   "checked_at": 1796435999,
    "last_change": {
     "at": 1795652996,
     "from": "down",
@@ -134,17 +134,17 @@
     "all": 99.698
    },
    "avg_ms": {
-    "24h": 974,
-    "7d": 1061,
+    "24h": 968,
+    "7d": 1059,
     "30d": 1013,
     "90d": 1256,
     "all": 1256
    },
    "totals": {
-    "checks": 1988,
-    "available": 1982,
-    "ms_sum": 2489286,
-    "ms_n": 1982,
+    "checks": 1989,
+    "available": 1983,
+    "ms_sum": 2490108,
+    "ms_n": 1983,
     "first": 1790866562
    },
    "incident": null
@@ -155,8 +155,8 @@
    "url": "https://global.media.ream.st/icon.png",
    "status": "up",
    "code": 200,
-   "ms": 67,
-   "checked_at": 1796435699,
+   "ms": 1010,
+   "checked_at": 1796435999,
    "last_change": {
     "at": 1790866562,
     "from": null,
@@ -170,17 +170,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 401,
-    "7d": 402,
-    "30d": 446,
+    "24h": 427,
+    "7d": 407,
+    "30d": 447,
     "90d": 493,
     "all": 493
    },
    "totals": {
-    "checks": 1992,
-    "available": 1992,
-    "ms_sum": 982243,
-    "ms_n": 1992,
+    "checks": 1993,
+    "available": 1993,
+    "ms_sum": 983253,
+    "ms_n": 1993,
     "first": 1790866562
    },
    "incident": null
@@ -188,7 +188,7 @@
  ],
  "cadence": {
   "window": 86400,
-  "checks": 23,
-  "every": 3564
+  "checks": 24,
+  "every": 3422
  }
 }
