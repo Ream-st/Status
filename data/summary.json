@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generator": "GitHup",
- "updated": 1796735510,
+ "updated": 1796735809,
  "name": "Ream.st Status",
  "status": "up",
  "monitors": [
@@ -11,8 +11,8 @@
    "url": "https://ream.st/",
    "status": "up",
    "code": 200,
-   "ms": 779,
-   "checked_at": 1796735508,
+   "ms": 661,
+   "checked_at": 1796735808,
    "last_change": {
     "at": 1795652096,
     "from": "down",
@@ -22,21 +22,21 @@
     "24h": 100.0,
     "7d": 100.0,
     "30d": 99.562,
-    "90d": 99.368,
-    "all": 99.368
+    "90d": 99.369,
+    "all": 99.369
    },
    "avg_ms": {
-    "24h": 782,
-    "7d": 820,
-    "30d": 816,
+    "24h": 774,
+    "7d": 818,
+    "30d": 815,
     "90d": 1243,
     "all": 1243
    },
    "totals": {
-    "checks": 2060,
-    "available": 2047,
-    "ms_sum": 2544569,
-    "ms_n": 2047,
+    "checks": 2061,
+    "available": 2048,
+    "ms_sum": 2545230,
+    "ms_n": 2048,
     "first": 1790866562
    },
    "incident": null
@@ -47,8 +47,8 @@
    "url": "https://multi.st/",
    "status": "up",
    "code": 200,
-   "ms": 777,
-   "checked_at": 1796735508,
+   "ms": 678,
+   "checked_at": 1796735808,
    "last_change": {
     "at": 1795652396,
     "from": "down",
@@ -58,21 +58,21 @@
     "24h": 100.0,
     "7d": 100.0,
     "30d": 99.416,
-    "90d": 99.368,
-    "all": 99.368
+    "90d": 99.369,
+    "all": 99.369
    },
    "avg_ms": {
-    "24h": 838,
-    "7d": 890,
-    "30d": 922,
+    "24h": 828,
+    "7d": 889,
+    "30d": 921,
     "90d": 1240,
     "all": 1240
    },
    "totals": {
-    "checks": 2060,
-    "available": 2047,
-    "ms_sum": 2538731,
-    "ms_n": 2047,
+    "checks": 2061,
+    "available": 2048,
+    "ms_sum": 2539409,
+    "ms_n": 2048,
     "first": 1790866562
    },
    "incident": null
@@ -83,8 +83,8 @@
    "url": "https://twitch.multi.st/",
    "status": "up",
    "code": 200,
-   "ms": 934,
-   "checked_at": 1796735508,
+   "ms": 740,
+   "checked_at": 1796735808,
    "last_change": {
     "at": 1795652096,
     "from": "down",
@@ -98,17 +98,17 @@
     "all": 99.66
    },
    "avg_ms": {
-    "24h": 913,
-    "7d": 1025,
+    "24h": 901,
+    "7d": 1022,
     "30d": 1050,
-    "90d": 1407,
-    "all": 1407
+    "90d": 1406,
+    "all": 1406
    },
    "totals": {
-    "checks": 2060,
-    "available": 2053,
-    "ms_sum": 2887763,
-    "ms_n": 2053,
+    "checks": 2061,
+    "available": 2054,
+    "ms_sum": 2888503,
+    "ms_n": 2054,
     "first": 1790866562
    },
    "incident": null
@@ -119,8 +119,8 @@
    "url": "https://youtube.multi.st/",
    "status": "up",
    "code": 200,
-   "ms": 1070,
-   "checked_at": 1796735508,
+   "ms": 679,
+   "checked_at": 1796735808,
    "last_change": {
     "at": 1795652996,
     "from": "down",
@@ -134,17 +134,17 @@
     "all": 99.708
    },
    "avg_ms": {
-    "24h": 906,
-    "7d": 999,
-    "30d": 1006,
-    "90d": 1246,
-    "all": 1246
+    "24h": 891,
+    "7d": 996,
+    "30d": 1005,
+    "90d": 1245,
+    "all": 1245
    },
    "totals": {
-    "checks": 2060,
-    "available": 2054,
-    "ms_sum": 2558594,
-    "ms_n": 2054,
+    "checks": 2061,
+    "available": 2055,
+    "ms_sum": 2559273,
+    "ms_n": 2055,
     "first": 1790866562
    },
    "incident": null
@@ -155,8 +155,8 @@
    "url": "https://global.media.ream.st/icon.png",
    "status": "up",
    "code": 200,
-   "ms": 496,
-   "checked_at": 1796735508,
+   "ms": 208,
+   "checked_at": 1796735808,
    "last_change": {
     "at": 1790866562,
     "from": null,
@@ -170,17 +170,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 740,
-    "7d": 474,
+    "24h": 704,
+    "7d": 472,
     "30d": 445,
-    "90d": 494,
-    "all": 494
+    "90d": 493,
+    "all": 493
    },
    "totals": {
-    "checks": 2064,
-    "available": 2064,
-    "ms_sum": 1018784,
-    "ms_n": 2064,
+    "checks": 2065,
+    "available": 2065,
+    "ms_sum": 1018992,
+    "ms_n": 2065,
     "first": 1790866562
    },
    "incident": null
@@ -188,7 +188,7 @@
  ],
  "cadence": {
   "window": 86400,
-  "checks": 14,
-  "every": 4178
+  "checks": 15,
+  "every": 3901
  }
 }
