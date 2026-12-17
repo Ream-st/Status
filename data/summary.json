@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generator": "GitHup",
- "updated": 1797530204,
+ "updated": 1797530504,
  "name": "Ream.st Status",
  "status": "up",
  "monitors": [
@@ -11,8 +11,8 @@
    "url": "https://ream.st/",
    "status": "up",
    "code": 200,
-   "ms": 556,
-   "checked_at": 1797530203,
+   "ms": 725,
+   "checked_at": 1797530503,
    "last_change": {
     "at": 1797347261,
     "from": "down",
@@ -21,22 +21,22 @@
    "uptime": {
     "24h": 100.0,
     "7d": 98.888,
-    "30d": 99.267,
+    "30d": 99.268,
     "90d": 99.356,
     "all": 99.356
    },
    "avg_ms": {
-    "24h": 1408,
-    "7d": 926,
+    "24h": 1393,
+    "7d": 922,
     "30d": 857,
     "90d": 1225,
     "all": 1225
    },
    "totals": {
-    "checks": 2176,
-    "available": 2162,
-    "ms_sum": 2648660,
-    "ms_n": 2162,
+    "checks": 2177,
+    "available": 2163,
+    "ms_sum": 2649385,
+    "ms_n": 2163,
     "first": 1790866562
    },
    "incident": null
@@ -47,8 +47,8 @@
    "url": "https://multi.st/",
    "status": "up",
    "code": 200,
-   "ms": 668,
-   "checked_at": 1797530203,
+   "ms": 728,
+   "checked_at": 1797530503,
    "last_change": {
     "at": 1797347261,
     "from": "down",
@@ -57,22 +57,22 @@
    "uptime": {
     "24h": 100.0,
     "7d": 98.888,
-    "30d": 99.084,
+    "30d": 99.085,
     "90d": 99.356,
     "all": 99.356
    },
    "avg_ms": {
-    "24h": 1491,
-    "7d": 988,
+    "24h": 1486,
+    "7d": 984,
     "30d": 979,
-    "90d": 1228,
-    "all": 1228
+    "90d": 1227,
+    "all": 1227
    },
    "totals": {
-    "checks": 2176,
-    "available": 2162,
-    "ms_sum": 2654021,
-    "ms_n": 2162,
+    "checks": 2177,
+    "available": 2163,
+    "ms_sum": 2654749,
+    "ms_n": 2163,
     "first": 1790866562
    },
    "incident": null
@@ -83,8 +83,8 @@
    "url": "https://twitch.multi.st/",
    "status": "up",
    "code": 200,
-   "ms": 884,
-   "checked_at": 1797530203,
+   "ms": 858,
+   "checked_at": 1797530503,
    "last_change": {
     "at": 1797347261,
     "from": "down",
@@ -93,22 +93,22 @@
    "uptime": {
     "24h": 100.0,
     "7d": 98.888,
-    "30d": 99.267,
+    "30d": 99.268,
     "90d": 99.632,
     "all": 99.632
    },
    "avg_ms": {
-    "24h": 1729,
-    "7d": 1141,
-    "30d": 1074,
+    "24h": 1721,
+    "7d": 1137,
+    "30d": 1073,
     "90d": 1391,
     "all": 1391
    },
    "totals": {
-    "checks": 2176,
-    "available": 2168,
-    "ms_sum": 3015994,
-    "ms_n": 2168,
+    "checks": 2177,
+    "available": 2169,
+    "ms_sum": 3016852,
+    "ms_n": 2169,
     "first": 1790866562
    },
    "incident": null
@@ -119,8 +119,8 @@
    "url": "https://youtube.multi.st/",
    "status": "up",
    "code": 200,
-   "ms": 779,
-   "checked_at": 1797530203,
+   "ms": 801,
+   "checked_at": 1797530503,
    "last_change": {
     "at": 1797347261,
     "from": "down",
@@ -129,22 +129,22 @@
    "uptime": {
     "24h": 100.0,
     "7d": 98.888,
-    "30d": 99.084,
+    "30d": 99.085,
     "90d": 99.678,
     "all": 99.678
    },
    "avg_ms": {
     "24h": 1635,
-    "7d": 1075,
-    "30d": 1008,
+    "7d": 1065,
+    "30d": 1007,
     "90d": 1236,
     "all": 1236
    },
    "totals": {
-    "checks": 2176,
-    "available": 2169,
-    "ms_sum": 2680649,
-    "ms_n": 2169,
+    "checks": 2177,
+    "available": 2170,
+    "ms_sum": 2681450,
+    "ms_n": 2170,
     "first": 1790866562
    },
    "incident": null
@@ -155,8 +155,8 @@
    "url": "https://global.media.ream.st/icon.png",
    "status": "up",
    "code": 200,
-   "ms": 73,
-   "checked_at": 1797530203,
+   "ms": 426,
+   "checked_at": 1797530503,
    "last_change": {
     "at": 1790866562,
     "from": null,
@@ -170,17 +170,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 502,
-    "7d": 478,
+    "24h": 517,
+    "7d": 471,
     "30d": 456,
     "90d": 493,
     "all": 493
    },
    "totals": {
-    "checks": 2191,
-    "available": 2191,
-    "ms_sum": 1079800,
-    "ms_n": 2191,
+    "checks": 2192,
+    "available": 2192,
+    "ms_sum": 1080226,
+    "ms_n": 2192,
     "first": 1790866562
    },
    "incident": null
