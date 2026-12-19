@@ -22,11 +22,11 @@ Updated by GitHup whenever the status page is rebuilt (hourly, and when a status
 
 | Group | Monitor | Status | Uptime (24 h) | Uptime (7 d) | Uptime (30 d) | Response time (24 h) |
 | ----- | ------- | ------ | ------------- | ------------ | ------------- | -------------------- |
-| Ream.st | [Ream.st](https://ream.st/) | Up | 100.00% | 99.22% | 99.29% | 1171 ms |
-| Multi.st | [Multi.st](https://multi.st/) | Up | 100.00% | 99.22% | 99.11% | 1349 ms |
-| Multi.st | [Multi.st Twitch](https://twitch.multi.st/) | Up | 100.00% | 99.22% | 99.29% | 1108 ms |
-| Multi.st | [Multi.st YouTube](https://youtube.multi.st/) | Up | 100.00% | 99.22% | 99.11% | 1158 ms |
-| Shared | [Ream.st Media CDN](https://global.media.ream.st/icon.png) | Up | 100.00% | 100.00% | 100.00% | 425 ms |
+| Ream.st | [Ream.st](https://ream.st/) | Up | 100.00% | 99.22% | 99.28% | 1447 ms |
+| Multi.st | [Multi.st](https://multi.st/) | Up | 100.00% | 99.22% | 99.10% | 1613 ms |
+| Multi.st | [Multi.st Twitch](https://twitch.multi.st/) | Up | 100.00% | 99.22% | 99.28% | 1067 ms |
+| Multi.st | [Multi.st YouTube](https://youtube.multi.st/) | Up | 100.00% | 99.22% | 99.10% | 1182 ms |
+| Shared | [Ream.st Media CDN](https://global.media.ream.st/icon.png) | Up | 100.00% | 100.00% | 100.00% | 382 ms |
 <!-- githup:end -->
 
 ## What's monitored
