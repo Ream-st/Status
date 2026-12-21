@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generator": "GitHup",
- "updated": 1797894483,
+ "updated": 1797894782,
  "name": "Ream.st Status",
  "status": "up",
  "monitors": [
@@ -11,32 +11,32 @@
    "url": "https://ream.st/",
    "status": "up",
    "code": 200,
-   "ms": 891,
-   "checked_at": 1797894481,
+   "ms": 768,
+   "checked_at": 1797894781,
    "last_change": {
     "at": 1797893881,
     "from": "down",
     "to": "up"
    },
    "uptime": {
-    "24h": 95.0,
-    "7d": 98.734,
+    "24h": 95.238,
+    "7d": 98.742,
     "30d": 99.113,
-    "90d": 99.347,
-    "all": 99.347
+    "90d": 99.348,
+    "all": 99.348
    },
    "avg_ms": {
     "24h": 757,
-    "7d": 942,
-    "30d": 854,
+    "7d": 941,
+    "30d": 855,
     "90d": 1206,
     "all": 1206
    },
    "totals": {
-    "checks": 2300,
-    "available": 2285,
-    "ms_sum": 2755393,
-    "ms_n": 2285,
+    "checks": 2301,
+    "available": 2286,
+    "ms_sum": 2756161,
+    "ms_n": 2286,
     "first": 1790866562
    },
    "incident": null
@@ -47,32 +47,32 @@
    "url": "https://multi.st/",
    "status": "up",
    "code": 200,
-   "ms": 902,
-   "checked_at": 1797894481,
+   "ms": 766,
+   "checked_at": 1797894781,
    "last_change": {
     "at": 1797893881,
     "from": "down",
     "to": "up"
    },
    "uptime": {
-    "24h": 90.476,
-    "7d": 98.113,
+    "24h": 90.909,
+    "7d": 98.125,
     "30d": 98.761,
     "90d": 99.304,
     "all": 99.304
    },
    "avg_ms": {
-    "24h": 781,
-    "7d": 1050,
+    "24h": 780,
+    "7d": 1048,
     "30d": 972,
     "90d": 1214,
     "all": 1214
    },
    "totals": {
-    "checks": 2301,
-    "available": 2285,
-    "ms_sum": 2774850,
-    "ms_n": 2285,
+    "checks": 2302,
+    "available": 2286,
+    "ms_sum": 2775616,
+    "ms_n": 2286,
     "first": 1790866562
    },
    "incident": null
@@ -83,32 +83,32 @@
    "url": "https://twitch.multi.st/",
    "status": "up",
    "code": 200,
-   "ms": 1128,
-   "checked_at": 1797894481,
+   "ms": 873,
+   "checked_at": 1797894781,
    "last_change": {
     "at": 1797893881,
     "from": "down",
     "to": "up"
    },
    "uptime": {
-    "24h": 95.0,
-    "7d": 98.734,
+    "24h": 95.238,
+    "7d": 98.742,
     "30d": 99.113,
     "90d": 99.608,
     "all": 99.608
    },
    "avg_ms": {
-    "24h": 924,
-    "7d": 1075,
-    "30d": 1028,
+    "24h": 922,
+    "7d": 1073,
+    "30d": 1027,
     "90d": 1368,
     "all": 1368
    },
    "totals": {
-    "checks": 2300,
-    "available": 2291,
-    "ms_sum": 3134938,
-    "ms_n": 2291,
+    "checks": 2301,
+    "available": 2292,
+    "ms_sum": 3135811,
+    "ms_n": 2292,
     "first": 1790866562
    },
    "incident": null
@@ -119,32 +119,32 @@
    "url": "https://youtube.multi.st/",
    "status": "up",
    "code": 200,
-   "ms": 705,
-   "checked_at": 1797894481,
+   "ms": 834,
+   "checked_at": 1797894781,
    "last_change": {
     "at": 1797893881,
     "from": "down",
     "to": "up"
    },
    "uptime": {
-    "24h": 95.0,
-    "7d": 98.734,
+    "24h": 95.238,
+    "7d": 98.742,
     "30d": 98.936,
     "90d": 99.652,
     "all": 99.652
    },
    "avg_ms": {
-    "24h": 907,
-    "7d": 1045,
+    "24h": 903,
+    "7d": 1044,
     "30d": 998,
-    "90d": 1221,
-    "all": 1221
+    "90d": 1220,
+    "all": 1220
    },
    "totals": {
-    "checks": 2300,
-    "available": 2292,
-    "ms_sum": 2797491,
-    "ms_n": 2292,
+    "checks": 2301,
+    "available": 2293,
+    "ms_sum": 2798325,
+    "ms_n": 2293,
     "first": 1790866562
    },
    "incident": null
@@ -155,8 +155,8 @@
    "url": "https://global.media.ream.st/icon.png",
    "status": "up",
    "code": 200,
-   "ms": 82,
-   "checked_at": 1797894481,
+   "ms": 229,
+   "checked_at": 1797894781,
    "last_change": {
     "at": 1790866562,
     "from": null,
@@ -170,17 +170,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 380,
-    "7d": 409,
+    "24h": 374,
+    "7d": 408,
     "30d": 440,
     "90d": 486,
     "all": 486
    },
    "totals": {
-    "checks": 2346,
-    "available": 2346,
-    "ms_sum": 1140814,
-    "ms_n": 2346,
+    "checks": 2347,
+    "available": 2347,
+    "ms_sum": 1141043,
+    "ms_n": 2347,
     "first": 1790866562
    },
    "incident": null
@@ -188,7 +188,7 @@
  ],
  "cadence": {
   "window": 86400,
-  "checks": 27,
-  "every": 3097
+  "checks": 28,
+  "every": 2993
  }
 }
