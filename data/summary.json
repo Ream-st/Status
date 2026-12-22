@@ -1,169 +1,153 @@
 {
  "version": 1,
  "generator": "GitHup",
- "updated": 1797937629,
+ "updated": 1797957616,
  "name": "Ream.st Status",
- "status": "partial",
+ "status": "up",
  "monitors": [
   {
    "slug": "ream-st",
    "name": "Ream.st",
    "url": "https://ream.st/",
-   "status": "down",
-   "code": 401,
-   "ms": 207,
-   "checked_at": 1797936721,
+   "status": "up",
+   "code": 200,
+   "ms": 776,
+   "checked_at": 1797957615,
    "last_change": {
-    "at": 1797936721,
-    "from": "up",
-    "to": "down"
+    "at": 1797957615,
+    "from": "down",
+    "to": "up"
    },
    "uptime": {
-    "24h": 85.714,
-    "7d": 98.214,
-    "30d": 98.926,
+    "24h": 92.857,
+    "7d": 98.78,
+    "30d": 98.913,
     "90d": 99.307,
     "all": 99.307
    },
    "avg_ms": {
-    "24h": 700,
-    "7d": 926,
-    "30d": 854,
-    "90d": 1204,
-    "all": 1204
+    "24h": 705,
+    "7d": 928,
+    "30d": 858,
+    "90d": 1203,
+    "all": 1203
    },
    "totals": {
-    "checks": 2310,
-    "available": 2294,
-    "ms_sum": 2761175,
-    "ms_n": 2294,
+    "checks": 2311,
+    "available": 2295,
+    "ms_sum": 2761951,
+    "ms_n": 2295,
     "first": 1790866562
    },
-   "incident": {
-    "number": 45,
-    "url": "https://github.com/Ream-st/Status/issues/45",
-    "opened": 1797936721
-   }
+   "incident": null
   },
   {
    "slug": "multi-st",
    "name": "Multi.st",
    "url": "https://multi.st/",
-   "status": "down",
-   "code": 401,
-   "ms": 209,
-   "checked_at": 1797936721,
+   "status": "up",
+   "code": 200,
+   "ms": 986,
+   "checked_at": 1797957615,
    "last_change": {
-    "at": 1797936721,
-    "from": "up",
-    "to": "down"
+    "at": 1797957615,
+    "from": "down",
+    "to": "up"
    },
    "uptime": {
-    "24h": 80.0,
-    "7d": 97.633,
-    "30d": 98.571,
+    "24h": 86.666,
+    "7d": 98.181,
+    "30d": 98.553,
     "90d": 99.264,
     "all": 99.264
    },
    "avg_ms": {
-    "24h": 771,
-    "7d": 1033,
-    "30d": 972,
-    "90d": 1213,
-    "all": 1213
+    "24h": 788,
+    "7d": 1035,
+    "30d": 976,
+    "90d": 1212,
+    "all": 1212
    },
    "totals": {
-    "checks": 2311,
-    "available": 2294,
-    "ms_sum": 2781504,
-    "ms_n": 2294,
+    "checks": 2312,
+    "available": 2295,
+    "ms_sum": 2782490,
+    "ms_n": 2295,
     "first": 1790866562
    },
-   "incident": {
-    "number": 46,
-    "url": "https://github.com/Ream-st/Status/issues/46",
-    "opened": 1797936721
-   }
+   "incident": null
   },
   {
    "slug": "multi-st-twitch",
    "name": "Multi.st Twitch",
    "url": "https://twitch.multi.st/",
-   "status": "down",
-   "code": 401,
-   "ms": 187,
-   "checked_at": 1797936721,
+   "status": "up",
+   "code": 200,
+   "ms": 1070,
+   "checked_at": 1797957615,
    "last_change": {
-    "at": 1797936721,
-    "from": "up",
-    "to": "down"
+    "at": 1797957615,
+    "from": "down",
+    "to": "up"
    },
    "uptime": {
-    "24h": 85.714,
-    "7d": 98.214,
-    "30d": 98.926,
+    "24h": 92.857,
+    "7d": 98.78,
+    "30d": 98.913,
     "90d": 99.567,
     "all": 99.567
    },
    "avg_ms": {
-    "24h": 941,
-    "7d": 1065,
-    "30d": 1027,
-    "90d": 1367,
-    "all": 1367
+    "24h": 951,
+    "7d": 1069,
+    "30d": 1029,
+    "90d": 1366,
+    "all": 1366
    },
    "totals": {
-    "checks": 2310,
-    "available": 2300,
-    "ms_sum": 3143035,
-    "ms_n": 2300,
+    "checks": 2311,
+    "available": 2301,
+    "ms_sum": 3144105,
+    "ms_n": 2301,
     "first": 1790866562
    },
-   "incident": {
-    "number": 47,
-    "url": "https://github.com/Ream-st/Status/issues/47",
-    "opened": 1797936721
-   }
+   "incident": null
   },
   {
    "slug": "multi-st-youtube",
    "name": "Multi.st YouTube",
    "url": "https://youtube.multi.st/",
-   "status": "down",
-   "code": 401,
-   "ms": 213,
-   "checked_at": 1797936721,
+   "status": "up",
+   "code": 200,
+   "ms": 920,
+   "checked_at": 1797957615,
    "last_change": {
-    "at": 1797936721,
-    "from": "up",
-    "to": "down"
+    "at": 1797957615,
+    "from": "down",
+    "to": "up"
    },
    "uptime": {
-    "24h": 85.714,
-    "7d": 98.214,
-    "30d": 98.747,
+    "24h": 92.857,
+    "7d": 98.78,
+    "30d": 98.731,
     "90d": 99.61,
     "all": 99.61
    },
    "avg_ms": {
-    "24h": 1089,
-    "7d": 1050,
-    "30d": 1004,
+    "24h": 1076,
+    "7d": 1056,
+    "30d": 1005,
     "90d": 1220,
     "all": 1220
    },
    "totals": {
-    "checks": 2310,
-    "available": 2301,
-    "ms_sum": 2807727,
-    "ms_n": 2301,
+    "checks": 2311,
+    "available": 2302,
+    "ms_sum": 2808647,
+    "ms_n": 2302,
     "first": 1790866562
    },
-   "incident": {
-    "number": 48,
-    "url": "https://github.com/Ream-st/Status/issues/48",
-    "opened": 1797936721
-   }
+   "incident": null
   },
   {
    "slug": "ream-st-media-cdn",
@@ -171,8 +155,8 @@
    "url": "https://global.media.ream.st/icon.png",
    "status": "up",
    "code": 200,
-   "ms": 87,
-   "checked_at": 1797937622,
+   "ms": 457,
+   "checked_at": 1797957615,
    "last_change": {
     "at": 1790866562,
     "from": null,
@@ -186,17 +170,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 412,
-    "7d": 410,
-    "30d": 440,
+    "24h": 441,
+    "7d": 413,
+    "30d": 439,
     "90d": 486,
     "all": 486
    },
    "totals": {
-    "checks": 2363,
-    "available": 2363,
-    "ms_sum": 1148027,
-    "ms_n": 2363,
+    "checks": 2364,
+    "available": 2364,
+    "ms_sum": 1148484,
+    "ms_n": 2364,
     "first": 1790866562
    },
    "incident": null
@@ -204,7 +188,7 @@
  ],
  "cadence": {
   "window": 86400,
-  "checks": 28,
-  "every": 2543
+  "checks": 25,
+  "every": 3269
  }
 }
