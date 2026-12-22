@@ -18,15 +18,15 @@ Updated by GitHup whenever the status page is rebuilt (hourly, and when a status
 <!-- githup:start -->
 <!-- This table is written by GitHup (https://github.com/StuxGroup/GitHup); edits here are overwritten. -->
 
-**All systems operational** · [Live status page](https://status.ream.st/)
+**Partial outage** · [Live status page](https://status.ream.st/)
 
 | Group | Monitor | Status | Uptime (24 h) | Uptime (7 d) | Uptime (30 d) | Response time (24 h) |
 | ----- | ------- | ------ | ------------- | ------------ | ------------- | -------------------- |
-| Ream.st | [Ream.st](https://ream.st/) | Up | 92.85% | 98.80% | 99.10% | 709 ms |
-| Multi.st | [Multi.st](https://multi.st/) | Up | 86.66% | 98.21% | 98.74% | 773 ms |
-| Multi.st | [Multi.st Twitch](https://twitch.multi.st/) | Up | 92.85% | 98.80% | 99.10% | 937 ms |
-| Multi.st | [Multi.st YouTube](https://youtube.multi.st/) | Up | 92.85% | 98.80% | 98.92% | 1075 ms |
-| Shared | [Ream.st Media CDN](https://global.media.ream.st/icon.png) | Up | 100.00% | 100.00% | 100.00% | 440 ms |
+| Ream.st | [Ream.st](https://ream.st/) | **Down** | 85.71% | 98.21% | 98.92% | 700 ms |
+| Multi.st | [Multi.st](https://multi.st/) | **Down** | 80.00% | 97.63% | 98.57% | 771 ms |
+| Multi.st | [Multi.st Twitch](https://twitch.multi.st/) | **Down** | 85.71% | 98.21% | 98.92% | 941 ms |
+| Multi.st | [Multi.st YouTube](https://youtube.multi.st/) | **Down** | 85.71% | 98.21% | 98.74% | 1089 ms |
+| Shared | [Ream.st Media CDN](https://global.media.ream.st/icon.png) | Up | 100.00% | 100.00% | 100.00% | 412 ms |
 <!-- githup:end -->
 
 ## What's monitored
