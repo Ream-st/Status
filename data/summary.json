@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generator": "GitHup",
- "updated": 1798335664,
+ "updated": 1798335770,
  "name": "Ream.st Status",
  "status": "up",
  "monitors": [
@@ -155,8 +155,8 @@
    "url": "https://global.media.ream.st/icon.png",
    "status": "up",
    "code": 200,
-   "ms": 378,
-   "checked_at": 1798335663,
+   "ms": 132,
+   "checked_at": 1798335765,
    "last_change": {
     "at": 1790866562,
     "from": null,
@@ -170,17 +170,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 480,
-    "7d": 418,
-    "30d": 434,
+    "24h": 471,
+    "7d": 417,
+    "30d": 433,
     "90d": 482,
     "all": 482
    },
    "totals": {
-    "checks": 2515,
-    "available": 2515,
-    "ms_sum": 1213167,
-    "ms_n": 2515,
+    "checks": 2516,
+    "available": 2516,
+    "ms_sum": 1213299,
+    "ms_n": 2516,
     "first": 1790866562
    },
    "incident": null
@@ -188,7 +188,7 @@
  ],
  "cadence": {
   "window": 86400,
-  "checks": 36,
-  "every": 2054
+  "checks": 37,
+  "every": 2000
  }
 }
