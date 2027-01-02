@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generator": "GitHup",
- "updated": 1798873404,
+ "updated": 1798873705,
  "name": "Ream.st Status",
  "status": "up",
  "monitors": [
@@ -11,8 +11,8 @@
    "url": "https://ream.st/",
    "status": "up",
    "code": 200,
-   "ms": 894,
-   "checked_at": 1798873403,
+   "ms": 607,
+   "checked_at": 1798873704,
    "last_change": {
     "at": 1798045936,
     "from": "down",
@@ -21,7 +21,7 @@
    "uptime": {
     "24h": 100.0,
     "7d": 100.0,
-    "30d": 99.393,
+    "30d": 99.394,
     "90d": 99.325,
     "all": 99.351
    },
@@ -33,10 +33,10 @@
     "all": 1147
    },
    "totals": {
-    "checks": 2621,
-    "available": 2604,
-    "ms_sum": 2986614,
-    "ms_n": 2604,
+    "checks": 2622,
+    "available": 2605,
+    "ms_sum": 2987221,
+    "ms_n": 2605,
     "first": 1790866562
    },
    "incident": null
@@ -47,8 +47,8 @@
    "url": "https://multi.st/",
    "status": "up",
    "code": 200,
-   "ms": 850,
-   "checked_at": 1798873403,
+   "ms": 604,
+   "checked_at": 1798873704,
    "last_change": {
     "at": 1798045936,
     "from": "down",
@@ -57,22 +57,22 @@
    "uptime": {
     "24h": 100.0,
     "7d": 100.0,
-    "30d": 99.243,
+    "30d": 99.244,
     "90d": 99.286,
     "all": 99.313
    },
    "avg_ms": {
-    "24h": 626,
-    "7d": 753,
+    "24h": 625,
+    "7d": 752,
     "30d": 859,
-    "90d": 1180,
+    "90d": 1179,
     "all": 1159
    },
    "totals": {
-    "checks": 2622,
-    "available": 2604,
-    "ms_sum": 3018366,
-    "ms_n": 2604,
+    "checks": 2623,
+    "available": 2605,
+    "ms_sum": 3018970,
+    "ms_n": 2605,
     "first": 1790866562
    },
    "incident": null
@@ -83,8 +83,8 @@
    "url": "https://twitch.multi.st/",
    "status": "up",
    "code": 200,
-   "ms": 1148,
-   "checked_at": 1798873403,
+   "ms": 1345,
+   "checked_at": 1798873704,
    "last_change": {
     "at": 1798045936,
     "from": "down",
@@ -93,22 +93,22 @@
    "uptime": {
     "24h": 100.0,
     "7d": 100.0,
-    "30d": 99.393,
+    "30d": 99.394,
     "90d": 99.563,
     "all": 99.58
    },
    "avg_ms": {
-    "24h": 924,
-    "7d": 991,
+    "24h": 938,
+    "7d": 993,
     "30d": 1020,
     "90d": 1351,
     "all": 1324
    },
    "totals": {
-    "checks": 2621,
-    "available": 2610,
-    "ms_sum": 3456324,
-    "ms_n": 2610,
+    "checks": 2622,
+    "available": 2611,
+    "ms_sum": 3457669,
+    "ms_n": 2611,
     "first": 1790866562
    },
    "incident": null
@@ -119,8 +119,8 @@
    "url": "https://youtube.multi.st/",
    "status": "up",
    "code": 200,
-   "ms": 968,
-   "checked_at": 1798873403,
+   "ms": 698,
+   "checked_at": 1798873704,
    "last_change": {
     "at": 1798045936,
     "from": "down",
@@ -129,22 +129,22 @@
    "uptime": {
     "24h": 100.0,
     "7d": 100.0,
-    "30d": 99.393,
+    "30d": 99.394,
     "90d": 99.603,
     "all": 99.618
    },
    "avg_ms": {
-    "24h": 867,
-    "7d": 900,
-    "30d": 959,
+    "24h": 861,
+    "7d": 899,
+    "30d": 958,
     "90d": 1206,
     "all": 1184
    },
    "totals": {
-    "checks": 2621,
-    "available": 2611,
-    "ms_sum": 3092112,
-    "ms_n": 2611,
+    "checks": 2622,
+    "available": 2612,
+    "ms_sum": 3092810,
+    "ms_n": 2612,
     "first": 1790866562
    },
    "incident": null
@@ -155,8 +155,8 @@
    "url": "https://global.media.ream.st/icon.png",
    "status": "up",
    "code": 200,
-   "ms": 848,
-   "checked_at": 1798873403,
+   "ms": 114,
+   "checked_at": 1798873704,
    "last_change": {
     "at": 1790866562,
     "from": null,
@@ -170,17 +170,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 445,
-    "7d": 412,
+    "24h": 434,
+    "7d": 410,
     "30d": 432,
     "90d": 480,
     "all": 478
    },
    "totals": {
-    "checks": 2686,
-    "available": 2686,
-    "ms_sum": 1283316,
-    "ms_n": 2686,
+    "checks": 2687,
+    "available": 2687,
+    "ms_sum": 1283430,
+    "ms_n": 2687,
     "first": 1790866562
    },
    "incident": null
@@ -188,7 +188,7 @@
  ],
  "cadence": {
   "window": 86400,
-  "checks": 29,
-  "every": 2947
+  "checks": 30,
+  "every": 2856
  }
 }
